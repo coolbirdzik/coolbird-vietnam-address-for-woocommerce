@@ -59,6 +59,14 @@ Woocommerce plugin optimized for the Vietnamese market with Province/City, Distr
 
 ---
 
+## Publish a release
+
+Set the repository Actions secret `SVN_PASSWORD` to the WordPress.org SVN password for `coolbird`. Only trusted maintainers should have permission to push release tags.
+
+Update the changelog, commit the release on `main`, and push a new stable tag. For example, to publish 1.0.3 from the current commit, run `git tag v1.0.3` and `git push origin v1.0.3`.
+
+GitHub Actions builds the ZIP once using the tag version, attaches it to the GitHub release and publishes its contents to SVN trunk and a new version tag. If WordPress publishing fails, fix the cause and rerun the failed job. Existing SVN tags are never overwritten. Manual runs publish to GitHub only.
+
 ## License
 
 GPLv3 - Copyright (C) 2026 Nguyen Tan Hung

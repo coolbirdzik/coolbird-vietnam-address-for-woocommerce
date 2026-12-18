@@ -51,6 +51,14 @@ Plugin Woo tối ưu cho thị trường Việt Nam với hệ thống chọn T�
 
 ---
 
+## Phát hành phiên bản mới
+
+Thêm secret `SVN_PASSWORD` trong GitHub Actions của repo, dùng mật khẩu SVN WordPress.org của tài khoản `coolbird`. Chỉ cấp quyền đẩy tag phát hành cho người quản lý đáng tin cậy.
+
+Cập nhật changelog, commit và đẩy mã nguồn lên `main`. Ví dụ, để phát hành 1.0.3 từ commit hiện tại, chạy `git tag v1.0.3` rồi `git push origin v1.0.3`.
+
+GitHub Actions lấy phiên bản từ tag, build ZIP một lần, đính kèm vào GitHub Release và đưa nội dung ZIP lên trunk cùng tag mới trên SVN. Nếu bước đăng WordPress bị lỗi, hãy khắc phục rồi chạy lại job bị lỗi. Workflow giữ nguyên các tag SVN đã có. Chạy thủ công chỉ tạo bản phát hành trên GitHub.
+
 ## 📄 License
 
 GPLv3 - Copyright (C) 2026 Nguyen Tan Hung
