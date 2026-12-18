@@ -15,6 +15,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Custom field builder
 - Import/Export settings
 
+## [1.0.2] - 2026-12-18
+
+### Fixed
+
+- Preserve unchecked options when saving settings, including when only Enable Order Filter is selected.
+- Load the PayPal conversion class from its actual file when conversion is enabled.
+- Include the admin stylesheets in distribution packages.
+
 ## [1.0.0] - 2026-02-25
 
 ### Added

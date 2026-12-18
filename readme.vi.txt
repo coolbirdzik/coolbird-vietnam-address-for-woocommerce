@@ -5,7 +5,7 @@ Tags: woocommerce, vietnam, checkout, address
 Requires at least: 5.0
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -64,12 +64,22 @@ Plugin này bao gồm các file JavaScript đã được nén để sử dụng 
 3. File đã build sẽ nằm trong `assets/dist/`
 
 
-== Lịch sử phiên bản =
+== Lịch sử phiên bản ==
+
+= 1.0.2 - 2026-12-18 =
+- Sửa lỗi khiến website ngừng hoạt động khi bật quy đổi tiền tệ PayPal.
+- Giữ các tùy chọn đã bỏ chọn ở trạng thái tắt khi lưu cài đặt.
+- Bổ sung CSS bị thiếu của trang cài đặt vào gói plugin.
 
 = 1.0.0 - 2026-02-25 =
 - Phiên bản đầu tiên
 - Bộ chọn Tỉnh/Thành phố, Quận/Huyện, Xã/Phường
 - Tối ưu checkout và thêm trường điện thoại
+
+== Lưu ý khi nâng cấp ==
+
+= 1.0.2 =
+Nếu đã lưu cài đặt trên bản 1.0.1, hãy kiểm tra tất cả các tab và tắt những tùy chọn bị bật ngoài ý muốn, kể cả quy đổi tiền tệ PayPal.
 
 == Thông tin thêm =
 

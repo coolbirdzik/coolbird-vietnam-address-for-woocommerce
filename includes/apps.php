@@ -36,7 +36,7 @@ if($flra_options['freeship_remove_other_methob']){
     add_filter( 'woocommerce_package_rates', 'coolviad_hide_shipping_when_free_is_available', 100 );
 }
 if($flra_options['active_vnd2usd']){
-    include( 'class-coolbird_vietnam_address-vnd-paypal-standard.php' );
+    require_once __DIR__ . '/class-coolbird-vietnam-address-vnd-paypal-standard.php';
     new Coolviad_Vnd_Paypal_Standard(
         $flra_options['vnd_usd_rate'],
         $flra_options['vnd2usd_currency']

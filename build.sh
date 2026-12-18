@@ -69,8 +69,10 @@ cp -r cities dist/coolbird-vietnam-address/
 cp -r i18n dist/coolbird-vietnam-address/
 cp -r languages dist/coolbird-vietnam-address/
 
-# Copy built frontend (assets/dist folder)
+# Include static admin styles as well as the Vite bundles.
 mkdir -p dist/coolbird-vietnam-address/assets
+cp -r assets/css dist/coolbird-vietnam-address/assets/
+test -s dist/coolbird-vietnam-address/assets/css/admin-options.css
 if [ -d "assets/dist" ]; then
     cp -r assets/dist dist/coolbird-vietnam-address/assets/
     printf "${GREEN}✓ React bundles included${NC}\n"

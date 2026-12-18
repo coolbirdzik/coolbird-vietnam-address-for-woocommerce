@@ -49,19 +49,6 @@ if (! defined('ABSPATH')) {
                 : array();
             $posted_options = $this->sanitize_options($posted_options);
 
-            $checkbox_fields = array(
-                'active_village',
-                'required_village',
-                'to_vnd',
-                'active_vnd2usd',
-                'remove_methob_title',
-                'freeship_remove_other_methob',
-                'enable_firstname',
-                'enable_country',
-                'enable_postcode',
-                'active_filter_order',
-            );
-
             $managed_fields = array(
                 'address_schema',
                 'active_village',
@@ -79,15 +66,9 @@ if (! defined('ABSPATH')) {
                 'active_filter_order',
             );
 
+            // The sanitizer already maps unchecked boxes to an empty string.
             foreach ($managed_fields as $field_key) {
-                if (in_array($field_key, $checkbox_fields, true)) {
-                    $current_options[$field_key] = isset($posted_options[$field_key]) ? '1' : '';
-                    continue;
-                }
-
-                if (isset($posted_options[$field_key])) {
-                    $current_options[$field_key] = $posted_options[$field_key];
-                }
+                $current_options[$field_key] = $posted_options[$field_key];
             }
 
             $current_options = $this->sanitize_options($current_options);

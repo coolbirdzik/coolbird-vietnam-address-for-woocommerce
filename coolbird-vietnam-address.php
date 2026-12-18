@@ -2,7 +2,7 @@
 /*
  * Plugin Name: Coolbird Vietnam Address for WooCommerce
  * Plugin URI: https://github.com/coolbirdzik/coolbird-vietnam-address-for-woocommerce/coolbird-vietnam-address
- * Version: 1.0.1
+ * Version: 1.0.2
  * Description: Add province/city, district, commune/ward/town to checkout form and simplify checkout form
  * Author: CoolBirdZik
  * Author URI: https://github.com/coolbirdzik/coolbird-vietnam-address-for-woocommerce
@@ -479,7 +479,7 @@ if (
                 $sanitized[$field_key] = !empty($input[$field_key]) ? '1' : '';
             }
 
-            $sanitized['address_schema'] = in_array($input['address_schema'] ?? 'new', array('old', 'new'), true)
+            $sanitized['address_schema'] = in_array($input['address_schema'] ?? '', array('old', 'new'), true)
                 ? $input['address_schema']
                 : 'new';
             $sanitized['khoiluong_quydoi'] = max(0, (float) ($input['khoiluong_quydoi'] ?? $this->_defaultOptions['khoiluong_quydoi']));

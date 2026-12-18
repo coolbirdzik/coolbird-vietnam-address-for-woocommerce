@@ -5,7 +5,7 @@ Tags: woocommerce, vietnam, checkout, address
 Requires at least: 5.0
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -65,10 +65,20 @@ This plugin includes minified JavaScript bundles for production use. The origina
 
 == Changelog ==
 
+= 1.0.2 - 2026-12-18 =
+- Fixed a fatal error when PayPal currency conversion was enabled.
+- Saving settings now keeps unchecked options off.
+- Restored the missing settings page styles in the plugin package.
+
 = 1.0.0 - 2026-02-25 =
 - Initial release
 - Province/City, District, Ward selectors
 - Checkout optimization and phone field addition
+
+== Upgrade Notice ==
+
+= 1.0.2 =
+If you saved settings in 1.0.1, review all tabs and turn off any options enabled unintentionally, including PayPal conversion.
 
 == Additional Information ==
 
